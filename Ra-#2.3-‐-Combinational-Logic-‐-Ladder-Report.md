@@ -30,15 +30,15 @@ Paso #8: Documentación de ada etapa en formato Wiki.
 
 
 ## Materiales
-* Programas: 
-* CODESYS
-* OPENPLC
+- Programas:
+  - CODESYS
+  - OPENPLC
+- Físico:
+  - Diodos LED ×5
+  - DIP switch
+  - Resistencias 220 Ω
+  - Resistencias 330 Ω
+  - Cable UTP
+  - Jumpers
+  - Arduino Uno o ESP32
 
-* Físico
-* * Diodos Leds x5 
-* * Dip switch 
-* * Resistencias 220 Ω
-* * Resistencias 330 Ω
-* * Cable UTP
-* * Jumpers
-* * Arduino Uno o ESP32
