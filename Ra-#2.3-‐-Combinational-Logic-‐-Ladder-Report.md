@@ -1,14 +1,12 @@
-# Combinational Logic - Ladder Liquid Tank Report
-
-## Introducción 
+# Introducción 
 
 Este proyecto explora cómo la automatización industrial puede utilizarse para monitorear y controlar niveles de líquido en un tanque químico, reduciendo consumo de energía y desperdicio de líquidos.
 Se usaron herramientas como CODESYS para la simulación (HMI y lógica Ladder) y OPENPLC para validación con hardware real.
 
-## Justificación 
+# Justificación 
 La implementación de un sistema automatizado para el control de niveles de liquido en tanques es muy importante porque permite garantizar procesos industriales más seguros, eficientes y sostenibles. Al automatizar la supervisión de los niveles de líquido se evitan riesgos como el desbordamiento o el vaciado completo, los cuales podrían ocasionar pérdidas económicas, daños en la infraestructura e incluso riesgos para la seguridad de los funcionarios del proceso. Además, al utilizar herramientas como CODESYS para la simulación y OPENPLC para la validación en hardware real, se fomenta el aprendizaje práctico de estándares internacionales de automatización en diferentes procesos  y se aplican soluciones que optimizan el uso de energía y reducen el desperdicio de recursos, alineándose con las buenas prácticas de la ingeniería moderna.
 
-## Metodología
+# Metodología
 
 Para la realización de esta actividad, se puede dividir la metodología en diferentes etapas o pasos que explicaré a continuación: 
 
@@ -29,7 +27,7 @@ Para la realización de esta actividad, se puede dividir la metodología en dife
 * Paso #8: Documentación de ada etapa en formato Wiki. 
 
 
-## Materiales
+# Materiales
 - Programas:
   - CODESYS
   - OPENPLC
@@ -42,21 +40,23 @@ Para la realización de esta actividad, se puede dividir la metodología en dife
   - Jumpers
   - Arduino Uno o ESP32
 
-## Definición de Entradas y Salidas 
+# Definición de Entradas y Salidas 
 
 De acuerdo con la acitivdad a realizar se tuvo que identificar cuales eran las diferente entradas y salidas para el proceso. Cabe aclarar que para la actividad tanto las entradas como las salidas son digitales, lo que quiere decir que solo pueden tomar dos valores, 1 que hace referencia al modo activo y 0 que hace referencia al modo Apagado o No Activo.
 
-### Entradas
+# Entradas
 - B1_Tank_Empty: Representa cuando el nivel del líquido del tanque es bajo.
 - B2_Minimum_Level: Representa cuando el nivel del líquido del tanque es Medio.
 - B3_Overflow: Representa cuando el nivel del líquido del tanque es Alto.
 
-### Salidas
+# Salidas
 - H1_Correct: En el estado activo hace referencia a que el nivel del líquido del tanque está en una cantidad correcta.
 - H2_Too_Low: En el estado activo hace referencia a que el nivel del líquido del tanque está en una cantidad muy baja.
 - H3_Too_High: En el estado activo hace referencia a que el nivel del líquido del tanque está en una cantidad muy alta.
 - H4_Empty: En el estado activo hace referencia a que el nivel del líquido del tanque está vacío.
 - H5_Error: En el estado activo hace referencia a que existe un error en las configuraciones o combinaciones de los sensores.
+
+# Diseño e implementación lógica
 
 ## Tabla de verdad
 
