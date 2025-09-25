@@ -73,7 +73,12 @@ Cualquier otra combinación (001, 010, 011, 101) implica que un sensor superior 
 
 ## Circuitos Lógicos
 
-### ## Circuito Lógico Digital 
+Los circuitos a continuación se clasificaron por cada uno de los actuadores, en donde se hizo individualmente la tabla de verdad, el mapa de karnaugh, y su circuito lógico con el fin de entender y demostrar el funcionamiento con los tres sensores con cada uno de los actuadores.
+
+![WhatsApp Image 2025-09-25 at 11 17 47_eefcfbe8](https://github.com/user-attachments/assets/4bd7104d-e88d-42d6-b4a2-8fdb40aad2e1)
+
+
+### Circuito Lógico Digital 
 
 <img width="1112" height="849" alt="image" src="https://github.com/user-attachments/assets/f0f28bd0-3834-4b8f-948b-d74459e17412" />
 
