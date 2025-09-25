@@ -77,13 +77,18 @@ Los circuitos a continuación se clasificaron por cada uno de los actuadores, en
 
 ![WhatsApp Image 2025-09-25 at 11 17 47_eefcfbe8](https://github.com/user-attachments/assets/4bd7104d-e88d-42d6-b4a2-8fdb40aad2e1)
 
+![WhatsApp Image 2025-09-25 at 12 47 56_bf3310db](https://github.com/user-attachments/assets/35a34453-5c5c-433a-aabd-b62cc97a5747)
 
-### Circuito Lógico Digital 
+### Circuito Lógico Digital Completo
+
+El circuito mostrado implementa en compuertas lógicas el comportamiento definido en la tabla de verdad para el control de nivel del tanque. Las entradas B1, B2 y B3 representan los sensores de nivel. A partir de sus combinaciones, se activan las salidas correspondientes a los indicadores: H1_Correct, H2_Too_Low, H3_Too_High, H4_Empty y H5_Error. Cada salida se obtiene aplicando álgebra booleana así como ya se explicó anteriormente con la tabla de verdad. El uso de compuertas AND, OR y NOT permite implementar estas condiciones de forma electrónica, de modo que el sistema pueda monitorear en tiempo real el estado del tanque y reportar tanto niveles correctos como situaciones de error o sobrellenado. Así mismo, nos permite tener una visaulización de coo sería el circuito para el momento de montarlo en físico.
 
 <img width="1112" height="849" alt="image" src="https://github.com/user-attachments/assets/f0f28bd0-3834-4b8f-948b-d74459e17412" />
 
 
 ## Diagrama de Ladder 
+
+La herramienta CODESYS fue fundamental para la realización de esta actividad ya qu
 
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/fa6864d7-16d8-4c14-ad3b-39146e8ed9d1" />
 
