@@ -201,6 +201,10 @@ Además, se aplicaron principios de IEC 61508 (Seguridad funcional de sistemas e
 
 Por otro lado, el uso de buenas prácticas en el cableado, el dimensionamiento de resistencias y la protección de LEDs se basó en lineamientos de seguridad eléctrica básicos de la IEEE y recomendaciones de fabricantes de microcontroladores como Arduino. Estos estándares y guías permiten que el sistema sea más confiable, seguro y replicable en diferentes entornos de laboratorio o industriales.
 
+# Video Demostrativo
+
+
+
 # Bibliografía 
 
 [1] OpenPLC Project, OpenPLC Documentation. [Online]. Available: https://autonomylogic.com/docs/openplc-overview/
