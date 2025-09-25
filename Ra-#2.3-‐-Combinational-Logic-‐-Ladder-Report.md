@@ -111,7 +111,7 @@ La tabla de verdad describe el comportamiento del sistema de monitoreo de nivel 
 
 Cualquier otra combinación (001, 010, 011, 101) implica que un sensor superior está mojado mientras uno inferior está seco, lo cual no es físicamente posible en un tanque vertical, por lo tanto se marca como condición de error y se activa H5_Error. Esta codificación garantiza lecturas consistentes y permite diagnosticar fallas de sensores o cableado.
 
-<img width="1580" height="386" alt="image" src="https://github.com/user-attachments/assets/1728d920-ed17-48c9-87b8-84a3246f9499" />
+<img width="1280" height="386" alt="image" src="https://github.com/user-attachments/assets/1728d920-ed17-48c9-87b8-84a3246f9499" />
 
 ## Circuitos Lógicos
 
