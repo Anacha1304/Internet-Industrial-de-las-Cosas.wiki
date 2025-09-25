@@ -137,10 +137,11 @@ Cada variable se asoció a una dirección de memoria en OpenPLC (columna Locatio
 
 En la implementación física, el sistema que desarrollamos en CODESYS y las variables con OpenPLC fue llevado a una protoboard con el fin de representar de manera tangible el funcionamiento lógico previamente diseñado en el software. Para ello, se emplearon LEDs que actúan como indicadores visuales del estado del tanque (correcto, vacío, demasiado bajo, demasiado alto o error), resistencias para limitar la corriente y un DIP switch que simula las entradas de los sensores de nivel. Con esta configuración, es posible reproducir los distintos escenarios del tanque simplemente cambiando las posiciones del switch que acrúan como los sensores, lo que enciende o apaga los LEDs correspondientes que serían los actuadores. De esta forma, se logra una validación práctica y visible de la lógica implementada, permitiendo verificar que las condiciones de los sensores coincidan con los resultados esperados en la simulación.
 
+![WhatsApp Image 2025-09-25 at 14 36 12_b7cf0e3f](https://github.com/user-attachments/assets/1414e49f-440c-484f-86ba-5e7d9baa29e5)
 
-<img width="753" height="1167" alt="image" src="https://github.com/user-attachments/assets/bb251ccc-8fbb-46fa-97fb-131975451146" />
+![WhatsApp Image 2025-09-25 at 14 34 58_0a5c71e7](https://github.com/user-attachments/assets/16b842f4-2dfa-4a45-8aeb-a982cca64d0d)
 
-<img width="1316" height="786" alt="Screenshot 2025-09-25 142606" src="https://github.com/user-attachments/assets/855ba248-9234-4740-9b02-762cb4d6de62" />
+
 
 
 
