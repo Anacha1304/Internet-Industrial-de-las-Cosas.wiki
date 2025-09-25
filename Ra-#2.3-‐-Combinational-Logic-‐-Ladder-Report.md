@@ -31,7 +31,7 @@ Paso #8: Documentación de ada etapa en formato Wiki.
 
 ## Materiales
 * Programas: 
-* * CODESYS
+> * CODESYS
 * * OPENPLC
 
 * Físico
