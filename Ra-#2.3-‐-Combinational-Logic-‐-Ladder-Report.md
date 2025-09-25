@@ -33,9 +33,9 @@ Para la realización de esta actividad, se puede dividir la metodología en dife
   - OPENPLC
 - Físico:
   - Diodos LED ×5
-  - DIP switch
-  - Resistencias 220 Ω
-  - Resistencias 330 Ω
+  - DIP switch 
+  - Resistencias (220 Ω)
+  - Resistencias (330 Ω)
   - Cable UTP
   - Jumpers
   - Arduino Uno o ESP32
@@ -113,11 +113,27 @@ La interfaz HMI desarrollada permite visualizar el comportamiento del tanque en 
 
 ## Nivel alto: la alarma de nivel alto (H3_Too_High) se prende, advirtiendo que el tanque está cerca de desbordarse.
 
-<img width="400" height="939" alt="image" src="https://github.com/user-attachments/assets/e4acd4fd-a10b-4923-b9cb-013981ed9102" />
+<img width="400" height="344" alt="image" src="https://github.com/user-attachments/assets/e4acd4fd-a10b-4923-b9cb-013981ed9102" />
 
 ## Error: la luz de error (H5_Error) se enciende, representando combinaciones imposibles de sensores que indican una falla en la lectura. 
 
-<img width="1032" height="942" alt="image" src="https://github.com/user-attachments/assets/d59ebe4c-a2e6-438e-b076-c91c8a28ed9a" />
+<img width="400" height="344" alt="image" src="https://github.com/user-attachments/assets/d59ebe4c-a2e6-438e-b076-c91c8a28ed9a" />
+
+
+# Implementación en OPENPLC 
+
+Otra herramienta fundamental para realizar la actividad fue OpenPLC, la cual nos permitió definir las variables que vamos a utilizar y luego pasarlo a arduin. En la programación del sistema dentro de OpenPLC, fue necesario definir las entradas y salidas que representan tanto los sensores de nivel del tanque como las señales de salida que activan los indicadores de estado. Para ello, se configuraron variables de tipo BOOL (booleanas), facilitando así la representación de estados digitales simples como encendido/apagado o activado/desactivado. Por lo que en el programa se agregan como variables tanto las entradas como las salidas ya expuestas.
+
+<img width="1702" height="429" alt="image" src="https://github.com/user-attachments/assets/13e203e4-8496-475f-ab51-bc5a604559f6" />
+
+Cada variable se asoció a una dirección de memoria en OpenPLC (columna Location), lo que permite que el programa lea las entradas y active las salidas de manera automática en función de la lógica implementada en el diagrama Ladder. De esta forma, la tabla de variables sirve como puente entre el modelo lógico del sistema y la interacción con los elementos físicos o simulados del proceso.
+
+
+# Implementacizón física
+
+<img width="753" height="1167" alt="image" src="https://github.com/user-attachments/assets/bb251ccc-8fbb-46fa-97fb-131975451146" />
+
+<img width="786" height="1316" alt="image" src="https://github.com/user-attachments/assets/38a1ca8b-ce45-48a8-9628-62c8f6cd20d4" />
 
 
 
