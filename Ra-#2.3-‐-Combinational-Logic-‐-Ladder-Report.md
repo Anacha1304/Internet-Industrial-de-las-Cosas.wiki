@@ -1,6 +1,6 @@
 # Introducción 
 
-Este proyecto explora cómo la automatización industrial puede utilizarse para monitorear y controlar niveles de líquido en un tanque químico, reduciendo consumo de energía y desperdicio de líquidos.
+Este proyecto explora cómo la automatización industrial puede utilizarse para monitorear y controlar niveles de líquido en un tanque químico, reduciendo consumo de energía y desperdicio de líquidos específicamente químicos.
 Se usaron herramientas como CODESYS para la simulación (HMI y lógica Ladder) y OPENPLC para validación con hardware real.
 
 # Justificación 
@@ -183,10 +183,7 @@ Por otro lado, las salidas que corresponden a los indicadores luminosos (H1 a H5
 
 
 
-
-
-
-# Implementacizón física
+# Implementación física
 
 En la implementación física, el sistema que desarrollamos en CODESYS y las variables con OpenPLC fue llevado a una protoboard con el fin de representar de manera tangible el funcionamiento lógico previamente diseñado en el software. Para ello, se emplearon LEDs que actúan como indicadores visuales del estado del tanque (correcto, vacío, demasiado bajo, demasiado alto o error), resistencias para limitar la corriente y un DIP switch que simula las entradas de los sensores de nivel. Con esta configuración, es posible reproducir los distintos escenarios del tanque simplemente cambiando las posiciones del switch que acrúan como los sensores, lo que enciende o apaga los LEDs correspondientes que serían los actuadores. De esta forma, se logra una validación práctica y visible de la lógica implementada, permitiendo verificar que las condiciones de los sensores coincidan con los resultados esperados en la simulación.
 
@@ -194,15 +191,23 @@ En la implementación física, el sistema que desarrollamos en CODESYS y las var
 
 ![WhatsApp Image 2025-09-25 at 14 34 58_0a5c71e7](https://github.com/user-attachments/assets/16b842f4-2dfa-4a45-8aeb-a982cca64d0d)
 
-Gracias a esta conexión existente entre hardware (Arduino), software (OpenPLC) y lógica (Ladder), se logra una integración completa que permite que el sistema funcione tanto en simulación como en la práctica física, asegurando que lo que se probó en el entorno virtual se refleje fielmente en el prototipo real.
+Gracias a esta conexión existente entre hardware (Arduino), software (OpenPLC) y lógica (Ladder, CODESYS), se logra una integración completa que permite que el sistema funcione tanto en simulación como en la práctica física, asegurando que lo que se probó en el entorno virtual se refleje fielmente en el prototipo real.
 
 # Estándares de Ingeniería
 
+En el desarrollo de este proyecto se tuvieron en cuenta algunos estándares internacionales de automatización y control industrial. El principal es la norma IEC 61131-3, que define los lenguajes de programación de PLCs, incluyendo Ladder Diagram (LD), utilizado en esta práctica para implementar la lógica de control. Este estándar garantiza que el diseño sea portable y comprensible en diferentes entornos de automatización.
 
+Además, se aplicaron principios de IEC 61508 (Seguridad funcional de sistemas eléctricos/electrónicos programables) al identificar y manejar condiciones de error en la tabla de verdad (estados imposibles), asegurando que el sistema pueda detectar fallas en sensores o cableado.
+
+Por otro lado, el uso de buenas prácticas en el cableado, el dimensionamiento de resistencias y la protección de LEDs se basó en lineamientos de seguridad eléctrica básicos de la IEEE y recomendaciones de fabricantes de microcontroladores como Arduino. Estos estándares y guías permiten que el sistema sea más confiable, seguro y replicable en diferentes entornos de laboratorio o industriales.
 
 # Bibliografía 
 
+[1] OpenPLC Project, OpenPLC Documentation. [Online]. Available: https://autonomylogic.com/docs/openplc-overview/
 
+[2] CODESYS Group, CODESYS Documentation Portal. [Online]. Available: https://www.helpme-codesys.com/library-documentation/
+
+[3] Arduino, Arduino Documentation. [Online]. Available: https://docs.arduino.cc
 
 
 
