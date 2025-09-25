@@ -60,9 +60,23 @@ De acuerdo con la acitivdad a realizar se tuvo que identificar cuales eran las d
 
 ## Tabla de verdad
 
-La tabla de verdad describe el comportamiento del sistema de monitoreo de nivel con los tres sensores ya anteriormente expuestos: B1_Tank_Empty, B2_Minimum_Level y B3_Overflow. El valor 1 indica que el sensor está cubierto por líquido y 0 que está seco. Con esto, los únicos cuatro estados físicos coherentes del tanque son: vacío (000 → se enciende H4_Empty), nivel bajo (100 → solo B1 mojado, se enciende H2_Too_Low), nivel correcto (110 → B1 y B2 mojados con B3 seco, se enciende H1_Correct) y nivel alto/sobrellenado (111 → los tres mojados, se enciende H3_Too_High). Cualquier otra combinación (001, 010, 011, 101) implica que un sensor superior está mojado mientras uno inferior está seco, lo cual no es físicamente posible en un tanque vertical; por ello se marca como condición de error y se activa H5_Error. Esta codificación garantiza lecturas consistentes y permite diagnosticar fallas de sensores o cableado.
+La tabla de verdad describe el comportamiento del sistema de monitoreo de nivel con los tres sensores ya anteriormente expuestos: B1_Tank_Empty, B2_Minimum_Level y B3_Overflow. El valor 1 indica que el sensor está cubierto por líquido y 0 que está seco. Con esto, los únicos cuatro estados físicos coherentes del tanque son:
+
+- Vacío (000 → se enciende H4_Empty)
+- Nivel bajo (100 → solo B1 mojado, se enciende H2_Too_Low)
+- Nivel correcto (110 → B1 y B2 mojados con B3 seco, se enciende H1_Correct) 
+- Nivel alto/sobrellenado (111 → los tres mojados, se enciende H3_Too_High).
+
+Cualquier otra combinación (001, 010, 011, 101) implica que un sensor superior está mojado mientras uno inferior está seco, lo cual no es físicamente posible en un tanque vertical, por lo tanto se marca como condición de error y se activa H5_Error. Esta codificación garantiza lecturas consistentes y permite diagnosticar fallas de sensores o cableado.
 
 <img width="1580" height="386" alt="image" src="https://github.com/user-attachments/assets/1728d920-ed17-48c9-87b8-84a3246f9499" />
+
+## Circuitos Lógicos
+
+### ## Circuito Lógico Digital 
+
+<img width="1112" height="849" alt="image" src="https://github.com/user-attachments/assets/f0f28bd0-3834-4b8f-948b-d74459e17412" />
+
 
 ## Diagrama de Ladder 
 
