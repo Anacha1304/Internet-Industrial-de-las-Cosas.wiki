@@ -44,12 +44,40 @@ Paso #8: Documentación de ada etapa en formato Wiki.
 
 ## Definición de Entradas y Salidas 
 
-De acuerdo con la acitivdad 
+De acuerdo con la acitivdad a realizar se tuvo que identificar cuales eran las diferente entradas y salidas para el proceso. Cabe aclarar que para la actividad tanto las entradas como las salidas son digitales, lo que quiere decir que solo pueden tomar dos valores, 1 que hace referencia al modo activo y 0 que hace referencia al modo Apagado o No Activo.
+
+### Entradas
+- B1_Tank_Empty: Representa cuando el nivel del líquido del tanque es bajo.
+- B2_Minimum_Level: Representa cuando el nivel del líquido del tanque es Medio.
+- B3_Overflow: Representa cuando el nivel del líquido del tanque es Alto.
+
+### Salidas
+- H1_Correct: En el estado activo hace referencia a que el nivel del líquido del tanque está en una cantidad correcta.
+- H2_Too_Low: En el estado activo hace referencia a que el nivel del líquido del tanque está en una cantidad muy baja.
+- H3_Too_High: En el estado activo hace referencia a que el nivel del líquido del tanque está en una cantidad muy alta.
+- H4_Empty: En el estado activo hace referencia a que el nivel del líquido del tanque está vacío.
+- H5_Error: En el estado activo hace referencia a que existe un error en las configuraciones o combinaciones de los sensores.
 
 ## Tabla de verdad
+En esta tabla de verdad
 <img width="1000" height="200" alt="image" src="https://github.com/user-attachments/assets/ea16617a-720b-4f91-933d-6e82682c2d0e" />
 
 ## Diagrama de Ladder 
 
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/fa6864d7-16d8-4c14-ad3b-39146e8ed9d1" />
+
+
+
+
+<img width="1011" height="944" alt="image" src="https://github.com/user-attachments/assets/f71dca13-fb2d-443e-bc7e-23d2034e496d" />
+
+<img width="1071" height="949" alt="image" src="https://github.com/user-attachments/assets/8098e172-4b26-42aa-9f17-589fe233b726" />
+
+<img width="1058" height="931" alt="image" src="https://github.com/user-attachments/assets/3ca0f83a-db8b-4974-95ef-bec322248bb6" />
+
+<img width="1083" height="939" alt="image" src="https://github.com/user-attachments/assets/e4acd4fd-a10b-4923-b9cb-013981ed9102" />
+
+<img width="1083" height="939" alt="image" src="https://github.com/user-attachments/assets/0ddc8879-d480-4b17-bc9a-2ee45bf9c096" />
+
+
 
