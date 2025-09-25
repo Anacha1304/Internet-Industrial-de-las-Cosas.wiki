@@ -88,9 +88,11 @@ El circuito mostrado implementa en compuertas lógicas el comportamiento definid
 
 ## Diagrama de Ladder 
 
-La herramienta CODESYS fue fundamental para la realización de esta actividad ya qu
+La herramienta CODESYS fue fundamental para la realización de esta actividad ya que con este se pudo realizar el siguiente diagrama: 
 
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/fa6864d7-16d8-4c14-ad3b-39146e8ed9d1" />
+
+En este programa en Ladder, cada línea representa una condición diferente para encender una de los LED's. La primera línea lo que hace es que activa la luz de Correcto cuando el tanque está en un nivel adecuado, es decir, lleno hasta el mínimo y sin llegar al rebose. La segunda línea prende la luz de Muy Bajo cuando solo se activa el sensor inferior, mostrando que hay agua pero en cantidad insuficiente. La tercera línea enciende la luz de Muy Alto cuando los tres sensores detectan agua, indicando que el tanque se ha sobrellenado. La cuarta línea prende la luz de Vacío cuando ninguno de los sensores detecta agua, mostrando que el tanque está totalmente vacío. Finalmente, la última línea corresponde a la luz de Error, que se enciende cuando los sensores marcan combinaciones que no son posibles físicamente, como que el tanque esté vacío en un sensor superior y lleno en uno inferior al mismo tiempo.
 
 
 
