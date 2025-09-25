@@ -92,12 +92,45 @@ td
 	white-space:nowrap;
 	mso-rotate:0;}
 .xl65
+	{vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl66
+	{color:#92D050;
+	font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl67
+	{color:#E49EDD;
+	font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl68
+	{color:#104861;
+	font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl69
 	{font-weight:700;
 	text-align:center;
 	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:#4D93D9;
+	mso-pattern:black none;
 	white-space:normal;}
-.xl66
-	{vertical-align:middle;
+.xl70
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:#C00000;
+	mso-pattern:black none;
 	white-space:normal;}
 -->
 </style>
@@ -109,13 +142,13 @@ td
 B1 | B2 | B3 | H1_Correct | H2_Too_Low | H3_Too_High | H4_Empty | H5_Error
 -- | -- | -- | -- | -- | -- | -- | --
 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0
-1 | 0 | 0 | 0 | 1 | 0 | 0 | 0
-1 | 1 | 0 | 1 | 0 | 0 | 0 | 0
-1 | 1 | 1 | 0 | 0 | 1 | 0 | 0
 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1
 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1
 0 | 1 | 1 | 0 | 0 | 0 | 0 | 1
+1 | 0 | 0 | 0 | 1 | 0 | 0 | 0
 1 | 0 | 1 | 0 | 0 | 0 | 0 | 1
+1 | 1 | 0 | 1 | 0 | 0 | 0 | 0
+1 | 1 | 1 | 0 | 0 | 1 | 0 | 0
 
 
 
