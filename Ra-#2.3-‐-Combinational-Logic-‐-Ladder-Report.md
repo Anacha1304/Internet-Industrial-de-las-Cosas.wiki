@@ -10,21 +10,63 @@ La implementación de un sistema automatizado para el control de niveles de liqu
 
 Para la realización de esta actividad, se puede dividir la metodología en diferentes etapas o pasos que explicaré a continuación: 
 
-* Paso #1: Para comenzar se definió la tabla de verdad con las diferentes combinaciones de las entradas y salidas que iban a generar la solución propuesta.
+Paso 1: Definición del problema y alcance
 
-* Paso #2: Luego, teniendo en cuenta las condiciones necesarias para lograr el objetivo de la actividad se implementó la lógica en lenguaje Ladder usando la herramientas CODESYS.
+- Objetivo: monitorear y señalizar el nivel de un tanque con 3 sensores (B1, B2, B3) y 5 indicadores (H1–H5).
 
-* Paso #3: Con esto, se logró hacer el diseño del HMI en esta misma herramienta, CODESYS para así poder simular gráficamente el nivel del tanque según los diferentes actuadores.
+- Lógica: 1 = sensor cubierto por líquido; 0 = sensor seco.
 
-* Paso #4: Se corrió la simulación en CODESYS para hacer una validación de la lógica y asegurar que lo que se diseño y construyo efectivamente funciona de manera correcta. 
+Paso 2: Modelado lógico
 
-* Paso #5: Luego de la validación, se exportó o trasladó la programación a OPENPLC para poder lograr una ejecución en hardware real.
+- Se construyó la tabla de verdad con las 8 combinaciones de B1, B2, B3, definiendo salidas válidas (Vacío, Bajo, Correcto, Alto) y detectando combinaciones inválidas como Error.
 
-* Paso #6: Se hicieron las conexiones y pruebas con sensores y actuadores físicos, con los materiales necesarios, que se verán a continuación.
+- A partir de la tabla se obtuvieron las expresiones booleanas mínimas (K-map) para cada salida.
 
-* Paso #7: Se realizó una verificación del funcionamiento frente a los casos definidos en la tabla de verdad. 
+Paso 3: Diseño de circuitos lógicos
 
-* Paso #8: Documentación de ada etapa en formato Wiki. 
+- Con las ecuaciones simplificadas se elaboraron esquemáticos con compuertas (AND/OR/NOT) para cada salida y el circuito completo.
+
+- Este paso sirve como puente entre la teoría (K-map) y la implementación en PLC.
+
+Paso 4: Implementación en CODESYS (simulación)
+
+- Se tradujeron las ecuaciones a Ladder (IEC 61131-3): rungs para H1–H5.
+
+- Se diseñó un HMI (tanque con nivel y lámparas) para visualizar el comportamiento en tiempo real.
+
+- Se probaron los 8 casos de entrada y se corrigieron detalles hasta cumplir la tabla de verdad.
+
+Paso 5: Portabilidad a OPENPLC (validación en PLC abierto)
+
+- Se definieron las variables IEC (%IX entradas, %QX salidas) y se mapearon a pines del hardware (Arduino/ESP/RPi) desde el Runtime Web UI.
+
+- Se descargó el programa y se verificó que las señales coincidan con la simulación.
+
+Paos 6: Montaje y cableado del prototipo
+
+- Se armó el circuito en protoboard con: LEDs para H1–H5, resistencias limitadoras y DIP switch para simular B1–B3.
+
+- Se adoptaron resistencias pull-up/pull-down según la placa y se documentó el cableado.
+
+Paso 7: Plan de pruebas y resultados
+
+* Realización de pruebas:
+
+- Casos válidos: 000 (Vacío), 100 (Bajo), 110 (Correcto), 111 (Alto).
+
+- Casos inválidos: 001, 010, 011, 101 → Error.
+
+- Para cada caso se registró: entradas aplicadas, lámparas encendidas y resultado esperado vs. observado (CODESYS y hardware).
+
+Paso 8: Criterios de aceptación
+
+- Coincidencia 1:1 entre simulación CODESYS y ejecución en OPENPLC/hardware.
+
+- Ausencia de estados ambiguos; Error activo en combinaciones físicamente imposibles.
+
+Paso 9: Documentación y entrega
+
+- Se integraron en la Wiki: tabla de verdad, K-maps y esquemáticos, diagrama Ladder, capturas del HMI, mapeo %IX/%QX, fotos del protoboard y video de demostración.
 
 
 # Materiales
@@ -130,7 +172,13 @@ Cada variable se asoció a una dirección de memoria en OpenPLC (columna Locatio
 
 # Implementación Arduino
 
---
+En la implementación con Arduino fue necesario establecer un mapeo entre las entradas (sensores) y las salidas (indicadores) con los pines digitales de la placa, además de asociar cada uno con las variables declaradas en OpenPLC. En la tabla se observa cómo los sensores que detectan el nivel del tanque (B1, B2 y B3) fueron conectados a los pines digitales D2, D3 y D4, asignándolos a las direcciones de entrada %IX0.0, %IX0.1 y %IX0.2 respectivamente. Estas representan las señales que el PLC recibe para identificar si el tanque está vacío, en nivel mínimo o en condición de rebose.
+
+Por otro lado, las salidas que corresponden a los indicadores luminosos (H1 a H5) fueron configuradas en los pines digitales D8 a D12 del Arduino. Cada uno está vinculado con una dirección de salida en OpenPLC (%QX0.0 a %QX0.4), de modo que, dependiendo de la lógica Ladder programada, el sistema puede encender los LEDs para mostrar el estado real del tanque: correcto, muy bajo, muy alto, vacío o error.
+
+
+![WhatsApp Image 2025-09-25 at 15 28 22_dd08e46a](https://github.com/user-attachments/assets/f459e8bb-789d-4cbb-a434-8646908a7f9b)
+
 
 
 # Implementacizón física
@@ -141,9 +189,13 @@ En la implementación física, el sistema que desarrollamos en CODESYS y las var
 
 ![WhatsApp Image 2025-09-25 at 14 34 58_0a5c71e7](https://github.com/user-attachments/assets/16b842f4-2dfa-4a45-8aeb-a982cca64d0d)
 
+Gracias a esta conexión existente entre hardware (Arduino), software (OpenPLC) y lógica (Ladder), se logra una integración completa que permite que el sistema funcione tanto en simulación como en la práctica física, asegurando que lo que se probó en el entorno virtual se refleje fielmente en el prototipo real.
+
+# Estándares de Ingeniería
 
 
 
+# Bibliografía 
 
 
 
