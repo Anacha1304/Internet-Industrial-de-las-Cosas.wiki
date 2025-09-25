@@ -126,5 +126,5 @@ B1 | B2 | B3 | H1_Correct | H2_Too_Low | H3_Too_High | H4_Empty | H5_Error
 
 ## Diagrama de Ladder 
 
-<img width="1406" height="952" alt="image" src="https://github.com/user-attachments/assets/fa6864d7-16d8-4c14-ad3b-39146e8ed9d1" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/fa6864d7-16d8-4c14-ad3b-39146e8ed9d1" />
 
