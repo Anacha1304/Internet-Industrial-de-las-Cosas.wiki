@@ -179,6 +179,9 @@ Por otro lado, las salidas que corresponden a los indicadores luminosos (H1 a H5
 
 ![WhatsApp Image 2025-09-25 at 15 28 22_dd08e46a](https://github.com/user-attachments/assets/f459e8bb-789d-4cbb-a434-8646908a7f9b)
 
+<img width="1501" height="941" alt="image" src="https://github.com/user-attachments/assets/15e85443-8e1f-448a-a47e-f84cf968d52c" />
+
+
 
 
 # Implementacizón física
