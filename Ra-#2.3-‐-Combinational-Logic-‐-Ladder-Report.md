@@ -128,13 +128,19 @@ Otra herramienta fundamental para realizar la actividad fue OpenPLC, la cual nos
 
 Cada variable se asoció a una dirección de memoria en OpenPLC (columna Location), lo que permite que el programa lea las entradas y active las salidas de manera automática en función de la lógica implementada en el diagrama Ladder. De esta forma, la tabla de variables sirve como puente entre el modelo lógico del sistema y la interacción con los elementos físicos o simulados del proceso.
 
+# Implementación Arduino
+
+--
+
 
 # Implementacizón física
 
+En la implementación física, el sistema que desarrollamos en CODESYS y las variables con OpenPLC fue llevado a una protoboard con el fin de representar de manera tangible el funcionamiento lógico previamente diseñado en el software. Para ello, se emplearon LEDs que actúan como indicadores visuales del estado del tanque (correcto, vacío, demasiado bajo, demasiado alto o error), resistencias para limitar la corriente y un DIP switch que simula las entradas de los sensores de nivel. Con esta configuración, es posible reproducir los distintos escenarios del tanque simplemente cambiando las posiciones del switch que acrúan como los sensores, lo que enciende o apaga los LEDs correspondientes que serían los actuadores. De esta forma, se logra una validación práctica y visible de la lógica implementada, permitiendo verificar que las condiciones de los sensores coincidan con los resultados esperados en la simulación.
+
+
 <img width="753" height="1167" alt="image" src="https://github.com/user-attachments/assets/bb251ccc-8fbb-46fa-97fb-131975451146" />
 
-<img width="786" height="1316" alt="image" src="https://github.com/user-attachments/assets/38a1ca8b-ce45-48a8-9628-62c8f6cd20d4" />
-
+<img width="1316" height="786" alt="Screenshot 2025-09-25 142606" src="https://github.com/user-attachments/assets/855ba248-9234-4740-9b02-762cb4d6de62" />
 
 
 
