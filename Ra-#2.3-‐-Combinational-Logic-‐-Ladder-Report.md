@@ -170,6 +170,8 @@ Otra herramienta fundamental para realizar la actividad fue OpenPLC, la cual nos
 
 Cada variable se asoció a una dirección de memoria en OpenPLC (columna Location), lo que permite que el programa lea las entradas y active las salidas de manera automática en función de la lógica implementada en el diagrama Ladder. De esta forma, la tabla de variables sirve como puente entre el modelo lógico del sistema y la interacción con los elementos físicos o simulados del proceso.
 
+<img width="1201" height="641" alt="image" src="https://github.com/user-attachments/assets/15e85443-8e1f-448a-a47e-f84cf968d52c" />
+
 # Implementación Arduino
 
 En la implementación con Arduino fue necesario establecer un mapeo entre las entradas (sensores) y las salidas (indicadores) con los pines digitales de la placa, además de asociar cada uno con las variables declaradas en OpenPLC. En la tabla se observa cómo los sensores que detectan el nivel del tanque (B1, B2 y B3) fueron conectados a los pines digitales D2, D3 y D4, asignándolos a las direcciones de entrada %IX0.0, %IX0.1 y %IX0.2 respectivamente. Estas representan las señales que el PLC recibe para identificar si el tanque está vacío, en nivel mínimo o en condición de rebose.
@@ -179,7 +181,7 @@ Por otro lado, las salidas que corresponden a los indicadores luminosos (H1 a H5
 
 ![WhatsApp Image 2025-09-25 at 15 28 22_dd08e46a](https://github.com/user-attachments/assets/f459e8bb-789d-4cbb-a434-8646908a7f9b)
 
-<img width="1501" height="941" alt="image" src="https://github.com/user-attachments/assets/15e85443-8e1f-448a-a47e-f84cf968d52c" />
+
 
 
 
