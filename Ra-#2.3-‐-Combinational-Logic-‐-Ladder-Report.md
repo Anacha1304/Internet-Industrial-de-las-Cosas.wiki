@@ -13,12 +13,19 @@ La implementación de un sistema automatizado para el control de niveles de liqu
 Para la realización de esta actividad, se puede dividir la metodología en diferentes etapas o pasos que explicaré a continuación: 
 
 Paso #1: Para comenzar se definió la tabla de verdad con las diferentes combinaciones de las entradas y salidas que iban a generar la solución propuesta.
+
 Paso #2: Luego, teniendo en cuenta las condiciones necesarias para lograr el objetivo de la actividad se implementó la lógica en lenguaje Ladder usando la herramientas CODESYS.
+
 Paso #3: Con esto, se logró hacer el diseño del HMI en esta misma herramienta, CODESYS para así poder simular gráficamente el nivel del tanque según los diferentes actuadores.
+
 Paso #4: Se corrió la simulación en CODESYS para hacer una validación de la lógica y asegurar que lo que se diseño y construyo efectivamente funciona de manera correcta. 
+
 Paso #5: Luego de la validación, se exportó o trasladó la programación a OPENPLC para poder lograr una ejecución en hardware real.
+
 Paso #6: Se hicieron las conexiones y pruebas con sensores y actuadores físicos, con los materiales necesarios, que se verán a continuación.
+
 Paso #7: Se realizó una verificación del funcionamiento frente a los casos definidos en la tabla de verdad. 
+
 Paso #8: Documentación de ada etapa en formato Wiki. 
 
 
