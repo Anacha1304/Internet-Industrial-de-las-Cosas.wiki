@@ -12,21 +12,21 @@ La implementación de un sistema automatizado para el control de niveles de liqu
 
 Para la realización de esta actividad, se puede dividir la metodología en diferentes etapas o pasos que explicaré a continuación: 
 
-Paso #1: Para comenzar se definió la tabla de verdad con las diferentes combinaciones de las entradas y salidas que iban a generar la solución propuesta.
+* Paso #1: Para comenzar se definió la tabla de verdad con las diferentes combinaciones de las entradas y salidas que iban a generar la solución propuesta.
 
-Paso #2: Luego, teniendo en cuenta las condiciones necesarias para lograr el objetivo de la actividad se implementó la lógica en lenguaje Ladder usando la herramientas CODESYS.
+* Paso #2: Luego, teniendo en cuenta las condiciones necesarias para lograr el objetivo de la actividad se implementó la lógica en lenguaje Ladder usando la herramientas CODESYS.
 
-Paso #3: Con esto, se logró hacer el diseño del HMI en esta misma herramienta, CODESYS para así poder simular gráficamente el nivel del tanque según los diferentes actuadores.
+* Paso #3: Con esto, se logró hacer el diseño del HMI en esta misma herramienta, CODESYS para así poder simular gráficamente el nivel del tanque según los diferentes actuadores.
 
-Paso #4: Se corrió la simulación en CODESYS para hacer una validación de la lógica y asegurar que lo que se diseño y construyo efectivamente funciona de manera correcta. 
+* Paso #4: Se corrió la simulación en CODESYS para hacer una validación de la lógica y asegurar que lo que se diseño y construyo efectivamente funciona de manera correcta. 
 
-Paso #5: Luego de la validación, se exportó o trasladó la programación a OPENPLC para poder lograr una ejecución en hardware real.
+* Paso #5: Luego de la validación, se exportó o trasladó la programación a OPENPLC para poder lograr una ejecución en hardware real.
 
-Paso #6: Se hicieron las conexiones y pruebas con sensores y actuadores físicos, con los materiales necesarios, que se verán a continuación.
+* Paso #6: Se hicieron las conexiones y pruebas con sensores y actuadores físicos, con los materiales necesarios, que se verán a continuación.
 
-Paso #7: Se realizó una verificación del funcionamiento frente a los casos definidos en la tabla de verdad. 
+* Paso #7: Se realizó una verificación del funcionamiento frente a los casos definidos en la tabla de verdad. 
 
-Paso #8: Documentación de ada etapa en formato Wiki. 
+* Paso #8: Documentación de ada etapa en formato Wiki. 
 
 
 ## Materiales
@@ -59,8 +59,10 @@ De acuerdo con la acitivdad a realizar se tuvo que identificar cuales eran las d
 - H5_Error: En el estado activo hace referencia a que existe un error en las configuraciones o combinaciones de los sensores.
 
 ## Tabla de verdad
-En esta tabla de verdad
-<img width="1000" height="200" alt="image" src="https://github.com/user-attachments/assets/ea16617a-720b-4f91-933d-6e82682c2d0e" />
+
+La tabla de verdad describe el comportamiento del sistema de monitoreo de nivel con los tres sensores ya anteriormente expuestos: B1_Tank_Empty, B2_Minimum_Level y B3_Overflow. El valor 1 indica que el sensor está cubierto por líquido y 0 que está seco. Con esto, los únicos cuatro estados físicos coherentes del tanque son: vacío (000 → se enciende H4_Empty), nivel bajo (100 → solo B1 mojado, se enciende H2_Too_Low), nivel correcto (110 → B1 y B2 mojados con B3 seco, se enciende H1_Correct) y nivel alto/sobrellenado (111 → los tres mojados, se enciende H3_Too_High). Cualquier otra combinación (001, 010, 011, 101) implica que un sensor superior está mojado mientras uno inferior está seco, lo cual no es físicamente posible en un tanque vertical; por ello se marca como condición de error y se activa H5_Error. Esta codificación garantiza lecturas consistentes y permite diagnosticar fallas de sensores o cableado.
+
+<img width="1580" height="386" alt="image" src="https://github.com/user-attachments/assets/1728d920-ed17-48c9-87b8-84a3246f9499" />
 
 ## Diagrama de Ladder 
 
