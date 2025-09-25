@@ -44,12 +44,12 @@ Para la realización de esta actividad, se puede dividir la metodología en dife
 
 De acuerdo con la acitivdad a realizar se tuvo que identificar cuales eran las diferente entradas y salidas para el proceso. Cabe aclarar que para la actividad tanto las entradas como las salidas son digitales, lo que quiere decir que solo pueden tomar dos valores, 1 que hace referencia al modo activo y 0 que hace referencia al modo Apagado o No Activo.
 
-# Entradas
+### Entradas
 - B1_Tank_Empty: Representa cuando el nivel del líquido del tanque es bajo.
 - B2_Minimum_Level: Representa cuando el nivel del líquido del tanque es Medio.
 - B3_Overflow: Representa cuando el nivel del líquido del tanque es Alto.
 
-# Salidas
+### Salidas
 - H1_Correct: En el estado activo hace referencia a que el nivel del líquido del tanque está en una cantidad correcta.
 - H2_Too_Low: En el estado activo hace referencia a que el nivel del líquido del tanque está en una cantidad muy baja.
 - H3_Too_High: En el estado activo hace referencia a que el nivel del líquido del tanque está en una cantidad muy alta.
@@ -79,7 +79,7 @@ Los circuitos a continuación se clasificaron por cada uno de los actuadores, en
 
 ![WhatsApp Image 2025-09-25 at 12 47 56_bf3310db](https://github.com/user-attachments/assets/35a34453-5c5c-433a-aabd-b62cc97a5747)
 
-### Circuito Lógico Digital Completo
+## Circuito Lógico Digital Completo
 
 El circuito mostrado implementa en compuertas lógicas el comportamiento definido en la tabla de verdad para el control de nivel del tanque. Las entradas B1, B2 y B3 representan los sensores de nivel. A partir de sus combinaciones, se activan las salidas correspondientes a los indicadores: H1_Correct, H2_Too_Low, H3_Too_High, H4_Empty y H5_Error. Cada salida se obtiene aplicando álgebra booleana así como ya se explicó anteriormente con la tabla de verdad. El uso de compuertas AND, OR y NOT permite implementar estas condiciones de forma electrónica, de modo que el sistema pueda monitorear en tiempo real el estado del tanque y reportar tanto niveles correctos como situaciones de error o sobrellenado. Así mismo, nos permite tener una visaulización de coo sería el circuito para el momento de montarlo en físico.
 
@@ -95,21 +95,32 @@ La herramienta CODESYS fue fundamental para la realización de esta actividad ya
 En este programa en Ladder, cada línea representa una condición diferente para encender una de los LED's. La primera línea lo que hace es que activa la luz de Correcto cuando el tanque está en un nivel adecuado, es decir, lleno hasta el mínimo y sin llegar al rebose. La segunda línea prende la luz de Muy Bajo cuando solo se activa el sensor inferior, mostrando que hay agua pero en cantidad insuficiente. La tercera línea enciende la luz de Muy Alto cuando los tres sensores detectan agua, indicando que el tanque se ha sobrellenado. La cuarta línea prende la luz de Vacío cuando ninguno de los sensores detecta agua, mostrando que el tanque está totalmente vacío. Finalmente, la última línea corresponde a la luz de Error, que se enciende cuando los sensores marcan combinaciones que no son posibles físicamente, como que el tanque esté vacío en un sensor superior y lleno en uno inferior al mismo tiempo.
 
 
+## Diseño HMI en CODESYS (Human-Machiine Interface)
 
+La interfaz HMI desarrollada permite visualizar el comportamiento del tanque en tiempo real, mostrando tanto el nivel de agua como el estado de las alarmas. El sistema utiliza indicadores luminosos para señalar condiciones específicadas anteriormente tnato para cad sensor como para cada actuador, mientras que el rectángulo azul simula el llenado del tanque de acuerdo con la activación de los sensores. Gracias a esta representación gráfica, se facilita la comprensión del proceso y la interacción del usuario con el sistema de control.
+
+## Tanque vacío: se enciende la alarma de vacío (H4_Empty), indicando que no hay agua dentro del tanque.
 
 <img width="400" height="344" alt="image" src="https://github.com/user-attachments/assets/f71dca13-fb2d-443e-bc7e-23d2034e496d" />
 
-## hola
+## Nivel bajo: se ilumina la alarma de nivel bajo (H2_Too_Low), ya que el tanque contiene poca agua y no alcanza el mínimo requerido
 
 <img width="400" height="344" alt="image" src="https://github.com/user-attachments/assets/8098e172-4b26-42aa-9f17-589fe233b726" />
 
-## hola
+## Nivel correcto: el indicador de nivel correcto (H1_Correct) se activa, mostrando que el agua está en la medida adecuada y segura.
 
 <img width="400" height="344" alt="image" src="https://github.com/user-attachments/assets/3ca0f83a-db8b-4974-95ef-bec322248bb6" />
 
-## hola
+## Nivel alto: la alarma de nivel alto (H3_Too_High) se prende, advirtiendo que el tanque está cerca de desbordarse.
 
 <img width="400" height="939" alt="image" src="https://github.com/user-attachments/assets/e4acd4fd-a10b-4923-b9cb-013981ed9102" />
+
+## Error: la luz de error (H5_Error) se enciende, representando combinaciones imposibles de sensores que indican una falla en la lectura. 
+
+<img width="1032" height="942" alt="image" src="https://github.com/user-attachments/assets/d59ebe4c-a2e6-438e-b076-c91c8a28ed9a" />
+
+
+
 
 
 
