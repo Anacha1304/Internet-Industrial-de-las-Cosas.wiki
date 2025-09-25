@@ -69,7 +69,7 @@ En esta tabla de verdad
 
 
 
-<img width="1011" height="944" alt="image" src="https://github.com/user-attachments/assets/f71dca13-fb2d-443e-bc7e-23d2034e496d" />
+<img width="800" height="944" alt="image" src="https://github.com/user-attachments/assets/f71dca13-fb2d-443e-bc7e-23d2034e496d" />
 
 <img width="1071" height="949" alt="image" src="https://github.com/user-attachments/assets/8098e172-4b26-42aa-9f17-589fe233b726" />
 
@@ -77,7 +77,7 @@ En esta tabla de verdad
 
 <img width="1083" height="939" alt="image" src="https://github.com/user-attachments/assets/e4acd4fd-a10b-4923-b9cb-013981ed9102" />
 
-<img width="1083" height="939" alt="image" src="https://github.com/user-attachments/assets/0ddc8879-d480-4b17-bc9a-2ee45bf9c096" />
+
 
 
 
