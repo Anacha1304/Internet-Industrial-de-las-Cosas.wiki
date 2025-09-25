@@ -111,7 +111,7 @@ La tabla de verdad describe el comportamiento del sistema de monitoreo de nivel 
 
 Cualquier otra combinación (001, 010, 011, 101) implica que un sensor superior está mojado mientras uno inferior está seco, lo cual no es físicamente posible en un tanque vertical, por lo tanto se marca como condición de error y se activa H5_Error. Esta codificación garantiza lecturas consistentes y permite diagnosticar fallas de sensores o cableado.
 
-<img width="1280" height="386" alt="image" src="https://github.com/user-attachments/assets/1728d920-ed17-48c9-87b8-84a3246f9499" />
+<img width="1080" height="286" alt="image" src="https://github.com/user-attachments/assets/1728d920-ed17-48c9-87b8-84a3246f9499" />
 
 ## Circuitos Lógicos
 
@@ -125,7 +125,7 @@ Los circuitos a continuación se clasificaron por cada uno de los actuadores, en
 
 El circuito mostrado implementa en compuertas lógicas el comportamiento definido en la tabla de verdad para el control de nivel del tanque. Las entradas B1, B2 y B3 representan los sensores de nivel. A partir de sus combinaciones, se activan las salidas correspondientes a los indicadores: H1_Correct, H2_Too_Low, H3_Too_High, H4_Empty y H5_Error. Cada salida se obtiene aplicando álgebra booleana así como ya se explicó anteriormente con la tabla de verdad. El uso de compuertas AND, OR y NOT permite implementar estas condiciones de forma electrónica, de modo que el sistema pueda monitorear en tiempo real el estado del tanque y reportar tanto niveles correctos como situaciones de error o sobrellenado. Así mismo, nos permite tener una visaulización de coo sería el circuito para el momento de montarlo en físico.
 
-<img width="1112" height="849" alt="image" src="https://github.com/user-attachments/assets/f0f28bd0-3834-4b8f-948b-d74459e17412" />
+<img width="1112" height="749" alt="image" src="https://github.com/user-attachments/assets/f0f28bd0-3834-4b8f-948b-d74459e17412" />
 
 
 ## Diagrama de Ladder 
@@ -166,7 +166,7 @@ La interfaz HMI desarrollada permite visualizar el comportamiento del tanque en 
 
 Otra herramienta fundamental para realizar la actividad fue OpenPLC, la cual nos permitió definir las variables que vamos a utilizar y luego pasarlo a arduin. En la programación del sistema dentro de OpenPLC, fue necesario definir las entradas y salidas que representan tanto los sensores de nivel del tanque como las señales de salida que activan los indicadores de estado. Para ello, se configuraron variables de tipo BOOL (booleanas), facilitando así la representación de estados digitales simples como encendido/apagado o activado/desactivado. Por lo que en el programa se agregan como variables tanto las entradas como las salidas ya expuestas.
 
-<img width="1702" height="429" alt="image" src="https://github.com/user-attachments/assets/13e203e4-8496-475f-ab51-bc5a604559f6" />
+<img width="1202" height="229" alt="image" src="https://github.com/user-attachments/assets/13e203e4-8496-475f-ab51-bc5a604559f6" />
 
 Cada variable se asoció a una dirección de memoria en OpenPLC (columna Location), lo que permite que el programa lea las entradas y active las salidas de manera automática en función de la lógica implementada en el diagrama Ladder. De esta forma, la tabla de variables sirve como puente entre el modelo lógico del sistema y la interacción con los elementos físicos o simulados del proceso.
 
