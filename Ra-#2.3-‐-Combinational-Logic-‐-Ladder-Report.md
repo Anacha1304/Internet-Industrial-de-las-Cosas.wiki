@@ -47,7 +47,7 @@ Paso #8: Documentación de ada etapa en formato Wiki.
 De acuerdo con la acitivdad 
 
 ## Tabla de verdad
-<img width="1259" height="388" alt="image" src="https://github.com/user-attachments/assets/ea16617a-720b-4f91-933d-6e82682c2d0e" />
+<img width="100" height="200" alt="image" src="https://github.com/user-attachments/assets/ea16617a-720b-4f91-933d-6e82682c2d0e" />
 
 ## Diagrama de Ladder 
 
