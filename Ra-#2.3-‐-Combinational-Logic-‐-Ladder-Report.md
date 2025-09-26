@@ -217,7 +217,14 @@ Además, se aplicaron principios de IEC 61508 (Seguridad funcional de sistemas e
 
 Por otro lado, el uso de buenas prácticas en el cableado, el dimensionamiento de resistencias y la protección de LEDs se basó en lineamientos de seguridad eléctrica básicos de la IEEE y recomendaciones de fabricantes de microcontroladores como Arduino. Estos estándares y guías permiten que el sistema sea más confiable, seguro y replicable en diferentes entornos de laboratorio o industriales.
 
+# Conclusión
+
+El desarrollo de este proyecto permitió comprender de forma práctica cómo los sistemas de automatización industrial integran hardware y software para resolver problemas reales de control. A través del uso de CODESYS y OpenPLC, fue posible diseñar, simular y validar un sistema que asegura la correcta supervisión de niveles en un tanque químico, garantizando seguridad, eficiencia y reducción de riesgos. La implementación tanto en el entorno virtual como en el prototipo físico con Arduino demostró la importancia de los estándares internacionales y las buenas prácticas en ingeniería, logrando una solución confiable y replicable. En general, esta actividad no solo reforzó conceptos teóricos como tablas de verdad, mapas de Karnaugh y lógica booleana, sino que también mostró cómo estas bases se traducen en aplicaciones concretas que aportan valor en la industria
+
 # Video Demostrativo
+
+En el siguiente video podemos evidenciar de que se trata el proyecto, lo que utilicé para resolver la actividad y todo lo que hice para poder realizar cada paso: 
+
 [Video](https://unisabanaedu-my.sharepoint.com/:v:/g/personal/anachpe_unisabana_edu_co/EWJbWMPr99JMiEmPWzz4PZYBD4-EiyaZxYcr6c-ZOh1GBw?e=qdvypj&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 
