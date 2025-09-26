@@ -86,12 +86,12 @@ Paso 9: Documentación y entrega
 
 De acuerdo con la acitivdad a realizar se tuvo que identificar cuales eran las diferente entradas y salidas para el proceso. Cabe aclarar que para la actividad tanto las entradas como las salidas son digitales, lo que quiere decir que solo pueden tomar dos valores, 1 que hace referencia al modo activo y 0 que hace referencia al modo Apagado o No Activo.
 
-### Entradas
+### Entradas (Sensores)
 - B1_Tank_Empty: Representa cuando el nivel del líquido del tanque es bajo.
 - B2_Minimum_Level: Representa cuando el nivel del líquido del tanque es Medio.
 - B3_Overflow: Representa cuando el nivel del líquido del tanque es Alto.
 
-### Salidas
+### Salidas (Actuadores)
 - H1_Correct: En el estado activo hace referencia a que el nivel del líquido del tanque está en una cantidad correcta.
 - H2_Too_Low: En el estado activo hace referencia a que el nivel del líquido del tanque está en una cantidad muy baja.
 - H3_Too_High: En el estado activo hace referencia a que el nivel del líquido del tanque está en una cantidad muy alta.
@@ -170,6 +170,12 @@ la alarma de nivel alto (H3_Too_High) se prende, advirtiendo que el tanque está
 la luz de error (H5_Error) se enciende, representando combinaciones imposibles de sensores que indican una falla en la lectura. 
 
 <img width="400" height="344" alt="image" src="https://github.com/user-attachments/assets/d59ebe4c-a2e6-438e-b076-c91c8a28ed9a" />
+
+<img width="400" height="344" alt="image" src="https://github.com/user-attachments/assets/a578a38f-f2bd-4b73-b59d-673142f0542f" />
+
+<img width="400" height="344" alt="image" src="https://github.com/user-attachments/assets/03ea2f5c-749e-450a-9bc7-f4a50da4d6a7" />
+
+<img width="400" height="344" alt="image" src="https://github.com/user-attachments/assets/312b7057-98ba-4199-894c-d9bcb4fd51b9" />
 
 
 # Implementación en OPENPLC 
