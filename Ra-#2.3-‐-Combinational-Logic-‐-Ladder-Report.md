@@ -225,6 +225,6 @@ Por otro lado, el uso de buenas prácticas en el cableado, el dimensionamiento d
 
 [4] InfoPLC, Introducción a la programación en CODESYS. [Online]. Available: https://www.infoplc.net/descargas/codesys/introduccion-programacion-codesys#:~:text=CoDeSys%20es%20una%20herramienta
 
-[5] OpenAI, “ChatGPT,” OpenAI, San Francisco, CA, USA. [Online]. Available: https://chatgpt.com/.
+
 
 
