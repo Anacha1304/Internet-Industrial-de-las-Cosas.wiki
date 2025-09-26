@@ -141,7 +141,7 @@ En este programa en Ladder, cada línea representa una condición diferente para
 
 La interfaz HMI desarrollada permite visualizar el comportamiento del tanque en tiempo real, mostrando tanto el nivel de agua como el estado de las alarmas. El sistema utiliza indicadores luminosos para señalar condiciones específicadas anteriormente tnato para cad sensor como para cada actuador, mientras que el rectángulo azul simula el llenado del tanque de acuerdo con la activación de los sensores. Gracias a esta representación gráfica, se facilita la comprensión del proceso y la interacción del usuario con el sistema de control.
 
-## Tanque vacío: se enciende la alarma de vacío (H4_Empty), indicando que no hay agua dentro del tanque.
+#### Tanque vacío: se enciende la alarma de vacío (H4_Empty), indicando que no hay agua dentro del tanque.
 
 <img width="400" height="344" alt="image" src="https://github.com/user-attachments/assets/f71dca13-fb2d-443e-bc7e-23d2034e496d" />
 
