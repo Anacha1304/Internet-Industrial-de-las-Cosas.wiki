@@ -145,19 +145,19 @@ La interfaz HMI desarrollada permite visualizar el comportamiento del tanque en 
 
 <img width="400" height="344" alt="image" src="https://github.com/user-attachments/assets/f71dca13-fb2d-443e-bc7e-23d2034e496d" />
 
-## Nivel bajo: se ilumina la alarma de nivel bajo (H2_Too_Low), ya que el tanque contiene poca agua y no alcanza el mínimo requerido
+#### Nivel bajo: se ilumina la alarma de nivel bajo (H2_Too_Low), ya que el tanque contiene poca agua y no alcanza el mínimo requerido
 
 <img width="400" height="344" alt="image" src="https://github.com/user-attachments/assets/8098e172-4b26-42aa-9f17-589fe233b726" />
 
-## Nivel correcto: el indicador de nivel correcto (H1_Correct) se activa, mostrando que el agua está en la medida adecuada y segura.
+#### Nivel correcto: el indicador de nivel correcto (H1_Correct) se activa, mostrando que el agua está en la medida adecuada y segura.
 
 <img width="400" height="344" alt="image" src="https://github.com/user-attachments/assets/3ca0f83a-db8b-4974-95ef-bec322248bb6" />
 
-## Nivel alto: la alarma de nivel alto (H3_Too_High) se prende, advirtiendo que el tanque está cerca de desbordarse.
+#### Nivel alto: la alarma de nivel alto (H3_Too_High) se prende, advirtiendo que el tanque está cerca de desbordarse.
 
 <img width="400" height="344" alt="image" src="https://github.com/user-attachments/assets/e4acd4fd-a10b-4923-b9cb-013981ed9102" />
 
-## Error: la luz de error (H5_Error) se enciende, representando combinaciones imposibles de sensores que indican una falla en la lectura. 
+#### Error: la luz de error (H5_Error) se enciende, representando combinaciones imposibles de sensores que indican una falla en la lectura. 
 
 <img width="400" height="344" alt="image" src="https://github.com/user-attachments/assets/d59ebe4c-a2e6-438e-b076-c91c8a28ed9a" />
 
