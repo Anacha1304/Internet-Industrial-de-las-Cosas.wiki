@@ -141,23 +141,33 @@ En este programa en Ladder, cada línea representa una condición diferente para
 
 La interfaz HMI desarrollada permite visualizar el comportamiento del tanque en tiempo real, mostrando tanto el nivel de agua como el estado de las alarmas. El sistema utiliza indicadores luminosos para señalar condiciones específicadas anteriormente tnato para cad sensor como para cada actuador, mientras que el rectángulo azul simula el llenado del tanque de acuerdo con la activación de los sensores. Gracias a esta representación gráfica, se facilita la comprensión del proceso y la interacción del usuario con el sistema de control.
 
-#### Tanque vacío: se enciende la alarma de vacío (H4_Empty), indicando que no hay agua dentro del tanque.
+### Tanque vacío: 
+
+se enciende la alarma de vacío (H4_Empty), indicando que no hay agua dentro del tanque.
 
 <img width="400" height="344" alt="image" src="https://github.com/user-attachments/assets/f71dca13-fb2d-443e-bc7e-23d2034e496d" />
 
-#### Nivel bajo: se ilumina la alarma de nivel bajo (H2_Too_Low), ya que el tanque contiene poca agua y no alcanza el mínimo requerido
+### Nivel bajo: 
+
+se ilumina la alarma de nivel bajo (H2_Too_Low), ya que el tanque contiene poca agua y no alcanza el mínimo requerido
 
 <img width="400" height="344" alt="image" src="https://github.com/user-attachments/assets/8098e172-4b26-42aa-9f17-589fe233b726" />
 
-#### Nivel correcto: el indicador de nivel correcto (H1_Correct) se activa, mostrando que el agua está en la medida adecuada y segura.
+### Nivel correcto: 
+
+el indicador de nivel correcto (H1_Correct) se activa, mostrando que el agua está en la medida adecuada y segura.
 
 <img width="400" height="344" alt="image" src="https://github.com/user-attachments/assets/3ca0f83a-db8b-4974-95ef-bec322248bb6" />
 
-#### Nivel alto: la alarma de nivel alto (H3_Too_High) se prende, advirtiendo que el tanque está cerca de desbordarse.
+### Nivel alto: 
+
+la alarma de nivel alto (H3_Too_High) se prende, advirtiendo que el tanque está cerca de desbordarse.
 
 <img width="400" height="344" alt="image" src="https://github.com/user-attachments/assets/e4acd4fd-a10b-4923-b9cb-013981ed9102" />
 
-#### Error: la luz de error (H5_Error) se enciende, representando combinaciones imposibles de sensores que indican una falla en la lectura. 
+### Error: 
+
+la luz de error (H5_Error) se enciende, representando combinaciones imposibles de sensores que indican una falla en la lectura. 
 
 <img width="400" height="344" alt="image" src="https://github.com/user-attachments/assets/d59ebe4c-a2e6-438e-b076-c91c8a28ed9a" />
 
@@ -202,7 +212,7 @@ Además, se aplicaron principios de IEC 61508 (Seguridad funcional de sistemas e
 Por otro lado, el uso de buenas prácticas en el cableado, el dimensionamiento de resistencias y la protección de LEDs se basó en lineamientos de seguridad eléctrica básicos de la IEEE y recomendaciones de fabricantes de microcontroladores como Arduino. Estos estándares y guías permiten que el sistema sea más confiable, seguro y replicable en diferentes entornos de laboratorio o industriales.
 
 # Video Demostrativo
-
+[text](https://unisabanaedu-my.sharepoint.com/:v:/g/personal/anachpe_unisabana_edu_co/EWJbWMPr99JMiEmPWzz4PZYBD4-EiyaZxYcr6c-ZOh1GBw?e=n3ZkTF&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 
 # Bibliografía 
